@@ -1,0 +1,8 @@
+{
+"name": "N8N-on-render".
+"private":true.
+"version": "1.0.0.
+"engines":{"node": ">=18"}.
+"scripts":{"start": "N8N start"}.
+"dependencies":{"N8N": "^1.0.0"}
+}
